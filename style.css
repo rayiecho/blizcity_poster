@@ -1,0 +1,244 @@
+/* =============================================
+   BLIZCITY POSTER - style.css
+   The Label. The Movement.
+   ============================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;700;900&family=Dancing+Script:wght@700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #b0b0b0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 40px;
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* ── Poster Container ─────────────────────── */
+.poster {
+  width: 794px;
+  height: 1123px;
+  position: relative;
+  background: #fffef0;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+}
+
+/* ── Diagonal Stripe Background ──────────── */
+.stripes {
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    -45deg,
+    transparent,
+    transparent 18px,
+    rgba(245, 200, 50, 0.13) 18px,
+    rgba(245, 200, 50, 0.13) 19px
+  );
+  z-index: 0;
+}
+
+/* ── Gold Border Frames ───────────────────── */
+.border-outer {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  right: 14px;
+  bottom: 14px;
+  border: 2px solid #d4a017;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.border-inner {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  right: 20px;
+  bottom: 20px;
+  border: 1px solid rgba(212, 160, 23, 0.45);
+  z-index: 2;
+  pointer-events: none;
+}
+
+/* ── Header ───────────────────────────────── */
+.header {
+  position: absolute;
+  top: 26px;
+  left: 26px;
+  right: 26px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 10;
+  padding: 0 8px;
+}
+
+.header span {
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  color: #333;
+  text-transform: uppercase;
+}
+
+/* ── Main Title ───────────────────────────── */
+.title-wrap {
+  position: absolute;
+  top: 52px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  z-index: 10;
+}
+
+.main-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 148px;
+  letter-spacing: 4px;
+  line-height: 1;
+  color: #111;
+  display: inline-block;
+}
+
+.main-title .gold {
+  color: #e8910a;
+}
+
+/* ── Horizontal Divider Lines ─────────────── */
+.title-line {
+  position: absolute;
+  top: 200px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 720px;
+  height: 1px;
+  background: #d4a017;
+  z-index: 10;
+}
+
+.bottom-line {
+  position: absolute;
+  bottom: 160px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 720px;
+  height: 1px;
+  background: #d4a017;
+  z-index: 10;
+}
+
+/* ── Side Vertical Text ───────────────────── */
+.side-left {
+  position: absolute;
+  left: 28px;
+  top: 50%;
+  transform: translateY(-50%) rotate(-90deg);
+  font-size: 7px;
+  font-weight: 900;
+  letter-spacing: 4px;
+  color: rgba(180, 130, 10, 0.6);
+  text-transform: uppercase;
+  white-space: nowrap;
+  z-index: 10;
+}
+
+.side-right {
+  position: absolute;
+  right: 28px;
+  top: 50%;
+  transform: translateY(-50%) rotate(90deg);
+  font-size: 7px;
+  font-weight: 900;
+  letter-spacing: 4px;
+  color: rgba(180, 130, 10, 0.6);
+  text-transform: uppercase;
+  white-space: nowrap;
+  z-index: 10;
+}
+
+/* ── Artist Photo ─────────────────────────── */
+.photo-wrap {
+  position: absolute;
+  top: 218px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 460px;
+  height: 600px;
+  z-index: 10;
+  border: 2.5px solid #c8920a;
+  box-shadow:
+    0 0 0 6px rgba(200, 146, 10, 0.12),
+    0 8px 30px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  background: #2a1a0e;
+}
+
+.photo-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
+
+/* ── Bottom Section ───────────────────────── */
+.bottom {
+  position: absolute;
+  bottom: 36px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  z-index: 10;
+}
+
+/* Tags */
+.tags {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.tag {
+  background: #1a1a1a;
+  color: #e8910a;
+  font-size: 8px;
+  font-weight: 900;
+  letter-spacing: 2.5px;
+  padding: 5px 18px;
+  text-transform: uppercase;
+}
+
+/* Label text */
+.label-text {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 32px;
+  letter-spacing: 5px;
+  color: #111;
+  margin-bottom: 8px;
+}
+
+/* Est / website */
+.est-text {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: #888;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+/* Stars */
+.stars {
+  font-size: 16px;
+  color: #e8910a;
+  letter-spacing: 8px;
+}
